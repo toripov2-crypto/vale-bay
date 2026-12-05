@@ -1,0 +1,138 @@
+export interface DistrictInfo {
+  id: string;
+  name: string;
+  zoneLabel: string;
+  summary: string;
+  landmarks: string[];
+  spawnX: number;
+  spawnZ: number;
+  spawnYaw: number;
+  camFocusX: number;
+  camFocusY: number;
+  camFocusZ: number;
+  camRadius: number;
+  camHeight: number;
+}
+
+export const DISTRICT_SPAWNS: DistrictInfo[] = [
+  {
+    id: 'suffolk',
+    name: 'Suffolk West Side',
+    zoneLabel: 'Brownstone West',
+    summary: 'Gritty dockside avenues near Liberty Arms West, Globe Oil Suffolk, and starter muscle cars.',
+    landmarks: ['Liberty Arms West', 'Globe Oil Suffolk', 'Starter Sports & Muscle'],
+    spawnX: -152,
+    spawnZ: 38,
+    spawnYaw: Math.PI,
+    camFocusX: -120,
+    camFocusY: 11,
+    camFocusZ: 40,
+    camRadius: 68,
+    camHeight: 26,
+  },
+  {
+    id: 'star_junction',
+    name: 'Star Junction Midtown',
+    zoneLabel: 'Neon & Exotics',
+    summary: 'Illuminated towers anchored by the Auto Exotics supercar showroom and midtown avenues.',
+    landmarks: ['Auto Exotics Showroom', 'Neon Billboards', 'Midtown Crossings'],
+    spawnX: -40,
+    spawnZ: 62,
+    spawnYaw: Math.PI,
+    camFocusX: -40,
+    camFocusY: 14,
+    camFocusZ: 40,
+    camRadius: 72,
+    camHeight: 30,
+  },
+  {
+    id: 'middle_park',
+    name: 'Middle Park Plaza',
+    zoneLabel: 'Central Civic Park',
+    summary: 'Fountain civic park ringed by autumn trees, midtown avenues, and Liberty Arms East.',
+    landmarks: ['Central Fountain Plaza', 'Liberty Arms East', 'Parkland Cruiser'],
+    spawnX: 40,
+    spawnZ: 22,
+    spawnYaw: 0,
+    camFocusX: 40,
+    camFocusY: 10,
+    camFocusZ: 40,
+    camRadius: 64,
+    camHeight: 24,
+  },
+  {
+    id: 'algonquin',
+    name: 'Algonquin Financial Core',
+    zoneLabel: 'High-Rise Downtown',
+    summary: 'Steel-and-glass skyscrapers, Liberty Motors showroom, and high-speed downtown straightaways.',
+    landmarks: ['Liberty Motors Showroom', 'Skyscraper Canyon', 'Globe Oil Midtown'],
+    spawnX: 40,
+    spawnZ: -98,
+    spawnYaw: Math.PI,
+    camFocusX: 25,
+    camFocusY: 20,
+    camFocusZ: -100,
+    camRadius: 82,
+    camHeight: 36,
+  },
+  {
+    id: 'waterfront',
+    name: 'West Harbor & Marina',
+    zoneLabel: 'Ocean Pier & Boats',
+    summary: 'Sandy surf shoreline, wooden harbor pier with moored speedboats, and Bayshore Marina Exotics.',
+    landmarks: ['West Harbor Pier', 'Moored Jetmax Speedboat', 'Swim & Boat Access'],
+    spawnX: -286,
+    spawnZ: 0,
+    spawnYaw: Math.PI / 2,
+    camFocusX: -305,
+    camFocusY: 7,
+    camFocusZ: 0,
+    camRadius: 66,
+    camHeight: 22,
+  },
+  {
+    id: 'pelican_island',
+    name: 'Pelican Lighthouse Island',
+    zoneLabel: 'Offshore Island',
+    summary: 'Connected by Liberty Suspension Bridge with a sweeping lighthouse beacon, beach cove, and patrol dock.',
+    landmarks: ['Coastal Lighthouse', 'Liberty Bridge Span', 'LCPD Coast Guard Dock'],
+    spawnX: -468,
+    spawnZ: -80,
+    spawnYaw: -Math.PI / 2,
+    camFocusX: -495,
+    camFocusY: 12,
+    camFocusZ: -80,
+    camRadius: 74,
+    camHeight: 28,
+  },
+  {
+    id: 'smugglers_atoll',
+    name: "Smuggler's Atoll",
+    zoneLabel: 'Southwest Cay',
+    summary: 'Remote offshore cargo island reachable by swimming or speedboat with hidden cash and ammo crates.',
+    landmarks: ['Cargo Dock', 'Smuggler Stash', 'Open Ocean Crossing'],
+    spawnX: -376,
+    spawnZ: 265,
+    spawnYaw: Math.PI / 2,
+    camFocusX: -425,
+    camFocusY: 8,
+    camFocusZ: 265,
+    camRadius: 66,
+    camHeight: 22,
+  },
+  {
+    id: 'resort_island',
+    name: 'Algonquin North Island',
+    zoneLabel: 'Luxury Yacht Cay',
+    summary: 'Northern island getaway featuring a glass oceanfront pavilion and moored Marquis Yacht.',
+    landmarks: ['Yacht Pier', 'Oceanfront Pavilion', 'Deep Bay Waters'],
+    spawnX: 120,
+    spawnZ: -376,
+    spawnYaw: 0,
+    camFocusX: 120,
+    camFocusY: 9,
+    camFocusZ: -430,
+    camRadius: 72,
+    camHeight: 24,
+  },
+];
